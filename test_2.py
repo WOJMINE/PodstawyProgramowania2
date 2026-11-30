@@ -12,6 +12,8 @@ class CzlowiekRozumny:
         print(self.imie, self.nazwisko, self.wiek, self.plec)
 
 czlowiek1 = CzlowiekRozumny('k', 'Zofia', 'Bajka', 30)
+czlowiek2 = CzlowiekRozumny('k', 'Zofia', 'Bajka', 30)
+czlowiek3 = CzlowiekRozumny('k', 'Zofia', 'Bajka', 30)
 print(czlowiek1.imie, czlowiek1.nazwisko, czlowiek1.wiek)
 czlowiek1.pokaz_info()
 czlowiek1.postarz_sie(2107)

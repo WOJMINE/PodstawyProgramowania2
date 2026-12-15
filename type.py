@@ -65,3 +65,49 @@ zbior1 = {4, 1, 2, 0, 11}
 zbior2 = {4, 1, 2, 0, 11}
 print(zbior1 == zbior2)
 print(zbior1 is zbior2)
+
+# Zad 3.5.
+lista4 = [5, 9, 11, 4, 9]
+lista5 = lista4
+
+'''lista4[3] = 10
+print(lista4)
+print(lista5)
+
+print(lista4 == lista5)
+print(lista4 is lista5)'''
+
+lista5 = lista4.copy()
+print(lista4 == lista5)
+print(lista4 is lista5)
+
+lista6 = [[1, 2, 3], [4, 5, 6]]
+lista7 = lista6.copy()
+lista7.append([7, 8, 9])
+print(lista6)
+print(lista7)
+
+lista7[0][1] = 5
+print(lista6)
+print(lista7)
+
+# Zad 4.1.
+def pole_prostokata(a, b):
+    return a * b
+funkcja = pole_prostokata
+print(pole_prostokata(2, 3))
+print(funkcja(2, 3))
+
+#Zadanie 4.2.
+def dodaj_wektory(u, v):
+    return[u[0] + v[0], u[1] + v[1] + u[1]]
+
+def odejmij_wektory(u, v):
+    return[[u[0] - v[0], u[1] - v[1]]]
+def pomnoz_wektory(u, v):
+    return[u[0] * v[0], u[1] * v[1]]
+
+def operacja(dzialanie, u, v):
+    return dzialanie(u, v)
+
+print(operacja(dodaj_wektory, [1, 5], [8, 9]))

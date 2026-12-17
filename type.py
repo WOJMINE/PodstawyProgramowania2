@@ -111,3 +111,46 @@ def operacja(dzialanie, u, v):
     return dzialanie(u, v)
 
 print(operacja(dodaj_wektory, [1, 5], [8, 9]))
+
+def generator_liczb():
+    liczba2 = 1
+    while liczba < 100:
+        yield liczba2
+        liczba2 += 2
+
+gen1 = generator_liczb()
+'''print(next(gen1))
+print(next(gen1))
+print(next(gen1))
+print(list(gen1))'''
+for x in gen1:
+    print(x)
+
+#Zadanie 5.3.
+def liczby_pierwsze():
+    lista8 = []
+    liczba3 = 2
+    while True:
+        czy_pierwsza = True
+        for p in lista8:
+            if liczba3 % p == 0:
+                czy_pierwsza = False
+        if czy_pierwsza == True:
+        lista8.append(liczba3)
+        yield liczba3
+    liczba3 += 1
+
+gen2 = liczby_pierwsze()
+print(next(gen2))
+print(next(gen2))
+print(next(gen2))
+print(next(gen2))
+print(next(gen2))
+
+# Zad 6.1.
+def jakas_funkcja(arg1, *arg2, **arg3):
+    print(arg1)
+    print(arg2)
+    print(arg3)
+
+jakas_funkcja(45, 67, 70, 74, 90, 99, imie = 'Werhner', nazwisko = 'vonBraun', wiek = 47)

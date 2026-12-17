@@ -15,7 +15,7 @@ def v(self):
     return f'v = {self.__v} m/s'
 
 @v.setter
-def v(self, value)
+def v(self, value):
     self.__v = value
     if value >= 0:
         self.__v = value
